@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PORASHONA LAB | Student Productivity &amp; Essentials</title>
+<meta name="description" content="Digital study and productivity products for school, college and university students.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="bar wrap">
+  <a class="logo" href="#top">PORASHONA LAB</a>
+  <nav aria-label="Main">
+    <a href="#shop">Shop</a><a href="#about">About</a><a href="#faq">FAQ</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Study Smarter.<br>Make Progress.</h1>
+        <p>Student productivity and essentials for school, college and university.</p>
+        <a class="btn light" href="#shop">Browse products</a>
+      </div>
+      <div class="sheet" aria-hidden="true">
+        <strong>This week</strong>
+        <ul><li>Plan</li><li>Focus</li><li>Achieve</li><li>Life</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="shop" class="wrap section">
+    <h2>Shop</h2>
+    <div id="filters" class="filters" role="group" aria-label="Filter by category"></div>
+    <p id="category-note" class="muted"></p>
+    <div id="products" class="products" aria-live="polite"></div>
+    <noscript>Please turn on JavaScript to see the products.</noscript>
+  </section>
+
+  <section id="about" class="band">
+    <div class="wrap section split">
+      <h2>About</h2>
+      <p>PORASHONA LAB is a student brand from Bangladesh focused on productivity and essentials. Our products are organised around four parts of student life: planning, focusing, achieving and everyday living.</p>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap section split">
+    <h2>FAQ</h2>
+    <div>
+      <details><summary>How do I order?</summary><p>Open a product and tap “Order on WhatsApp”. A message with the product name and price is prepared for you to send.</p></details>
+      <details><summary>Can I pay on this website?</summary><p>No. The website does not take payments. Ask about payment in your WhatsApp chat.</p></details>
+      <details><summary>How will I receive a digital product?</summary><p>Ask about delivery on WhatsApp before you pay.</p></details>
+      <details><summary>What is in the Ultimate Student Productivity Kit?</summary><p>A 12-page PDF and a Digital Productivity Dashboard.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span class="logo">PORASHONA LAB</span><span>Study Smarter. Make Progress.</span></div></footer>
+
+<dialog id="detail" aria-labelledby="detail-title"></dialog>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

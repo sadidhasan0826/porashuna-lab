@@ -1,0 +1,67 @@
+:root{--deep:#173B70;--soft:#DCE8F7;--bg:#F5F7FA;--ink:#252B35;--display:"Bricolage Grotesque",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 1rem/1.65 Figtree,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2,h3,.logo{font-family:var(--display);line-height:1.1;color:var(--deep)}
+h1{font-size:clamp(2.6rem,8vw,5rem);letter-spacing:-.03em}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:1.25rem}
+a{color:var(--deep)}
+:focus-visible{outline:3px solid #5b8bd0;outline-offset:3px}
+.wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}
+.section{padding-block:clamp(3.5rem,8vw,6rem)}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;padding-block:1.1rem}
+.logo{font-weight:700;text-decoration:none}
+nav{display:flex;gap:1.5rem}
+nav a{text-decoration:none;font-weight:500}
+
+.hero{background:var(--deep);color:var(--soft);overflow:hidden}
+.hero h1{color:#fff}
+.hero-grid{display:grid;gap:3rem;padding-block:clamp(3.5rem,9vw,7rem)}
+.hero p{font-size:1.15rem;max-width:30ch;margin:1.25rem 0 2rem}
+.sheet{justify-self:center;width:min(320px,90%);background:#fff;color:var(--deep);padding:1.75rem;border-radius:4px;transform:rotate(3deg);box-shadow:14px 14px 0 var(--soft)}
+.sheet strong{font:700 1.5rem var(--display)}
+.sheet ul{list-style:none;margin-top:1rem}
+.sheet li{display:flex;align-items:center;gap:.8rem;padding:.9rem 0;border-bottom:1px solid var(--soft)}
+.sheet li::before{content:"";width:18px;height:18px;border:2px solid var(--deep);border-radius:3px}
+
+.btn{display:inline-block;background:var(--deep);color:#fff;border:2px solid var(--deep);padding:.7rem 1.3rem;border-radius:6px;font:600 1rem Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer;text-align:center}
+.btn:hover{filter:brightness(1.15)}
+.btn.light{background:#fff;border-color:#fff;color:var(--deep)}
+.btn.ghost{background:transparent;color:var(--deep)}
+.btn[aria-disabled=true]{opacity:.55;cursor:not-allowed}
+
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.75rem}
+.filters button{font:600 .95rem Figtree,system-ui,sans-serif;padding:.5rem 1.1rem;border:1px solid var(--deep);border-radius:99px;background:transparent;color:var(--deep);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--deep);color:#fff}
+.muted{color:#5b6472}
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:1.5rem;margin-top:1.5rem}
+.card{background:#fff;border:1px solid var(--soft);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s}
+.card:hover{border-color:var(--deep);box-shadow:0 12px 30px #173b701f}
+.cover{background:var(--soft);aspect-ratio:4/3;display:grid;place-items:center;padding:1.5rem}
+.cover img{width:100%;height:100%;object-fit:contain}
+.cover span{background:#fff;width:62%;aspect-ratio:3/4;padding:1rem;display:flex;align-items:center;font:700 1.15rem/1.2 var(--display);color:var(--deep);border-left:8px solid var(--deep);box-shadow:0 8px 20px #173b7026;overflow:hidden}
+.card-body{padding:1.25rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.price{font:700 1.5rem var(--display);color:var(--deep)}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:auto;padding-top:.5rem}
+.band{background:var(--soft)}
+.split{display:grid;gap:1rem}
+details{border-bottom:1px solid #b9cbe6;padding:1rem 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin-top:.5rem}
+footer{background:var(--ink);color:#fff;padding:2rem 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem}
+footer .logo{color:#fff}
+
+dialog{margin:auto;width:min(720px,100% - 1.5rem);max-height:90vh;border:0;border-radius:12px;padding:1.5rem;color:var(--ink)}
+dialog::backdrop{background:#0d2140b3}
+.close{float:right}
+dialog h2{clear:both;padding-top:1rem}
+dialog ul{margin:.5rem 0 1rem 1.2rem}
+.previews{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.75rem;margin:1.25rem 0}
+.previews img{width:100%;border:1px solid var(--soft)}
+
+@media(min-width:760px){
+  .hero-grid{grid-template-columns:1.4fr 1fr;align-items:center}
+  .split{grid-template-columns:1fr 2fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
