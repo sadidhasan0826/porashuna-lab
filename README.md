@@ -1,4 +1,3 @@
-# porashuna-lab
 # PORASHONA LAB
 
 **Student Productivity & Essentials**
