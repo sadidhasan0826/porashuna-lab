@@ -14,6 +14,13 @@
     return `<a class="btn" href="${url}" target="_blank" rel="noopener">Order on WhatsApp</a>`;
   }
 
+  // Shows a button only for an https link or a .pdf file in your repository.
+  function sampleButton(p) {
+    const link = (p.sample || "").trim();
+    if (!/^(https:\/\/\S+|(?![a-z]+:|\/)\S+\.pdf)$/i.test(link)) return "";
+    return `<a class="btn ghost" href="${esc(link)}" target="_blank" rel="noopener noreferrer">Try Sample</a>`;
+  }
+
   const cover = (p) => `<div class="cover">${p.cover
     ? `<img src="${esc(p.cover)}" alt="${esc(p.name)} cover">`
     : `<span>${esc(p.name)}</span>`}</div>`;
@@ -31,6 +38,7 @@
           <p class="price">${price(p)}</p>
           <div class="actions">
             <a class="btn ghost" href="#product=${esc(p.id)}">View details</a>
+            ${sampleButton(p)}
             ${orderButton(p)}
           </div>
         </div>
@@ -54,7 +62,7 @@
       <h3>What’s included</h3>
       <ul>${p.includes.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>
       ${previews}
-      ${orderButton(p)}`;
+      <div class="actions">${sampleButton(p)}${orderButton(p)}</div>`;
     dialog.querySelector(".close").onclick = () => dialog.close();
     if (!dialog.open) dialog.showModal();
   }

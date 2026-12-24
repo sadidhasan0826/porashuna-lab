@@ -37,6 +37,7 @@ const PRODUCTS = [
       "images/weekly.png",
       "images/habit.png",
       "images/dashboard.png"
-    ]
+    ],
+    sample: "" // this product's sample, e.g. "samples/kit-sample.pdf"
   }
 ];
