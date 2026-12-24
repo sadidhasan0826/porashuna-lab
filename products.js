@@ -2,7 +2,7 @@
 /* Porashona Lab Product Catalogue */
 
 const STORE = {
-  whatsappNumber: "YOUR_WHATSAPP_NUMBER",
+  whatsappNumber: "8801572228465",
   currency: "৳"
 };
 
