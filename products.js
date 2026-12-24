@@ -38,6 +38,6 @@ const PRODUCTS = [
       "images/habit.png",
       "images/dashboard.png"
     ],
-    sample: "" // this product's sample, e.g. "samples/kit-sample.pdf"
+    sample: "https://drive.google.com/file/d/1qmmBembn4YpfCxs6iIxtZKUxdL-9DQXC/view?usp=drivesdk"
   }
 ];
