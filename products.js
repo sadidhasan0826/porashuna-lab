@@ -1,9 +1,9 @@
-/* Edit this file to manage your shop. */
+
+/* Porashona Lab Product Catalogue */
 
 const STORE = {
-  // Country code + number, digits only (no +, spaces or dashes).
   whatsappNumber: "YOUR_WHATSAPP_NUMBER",
-  currency: "BDT"
+  currency: "৳"
 };
 
 const CATEGORIES = {
@@ -15,14 +15,28 @@ const CATEGORIES = {
 
 const PRODUCTS = [
   {
-    id: "ultimate-student-productivity-kit", // unique, lowercase, hyphens
+    id: "ultimate-student-productivity-kit",
     name: "Ultimate Student Productivity Kit",
     category: "PLAN",
     price: 149,
-    summary: "A 12-page PDF and a Digital Productivity Dashboard.",
-    includes: ["12-page PDF", "Digital Productivity Dashboard"],
-    cover: "",     // e.g. "images/kit-cover.jpg"
-    previews: []   // e.g. ["images/page-1.jpg", "images/dashboard.jpg"]
+    summary: "A complete student productivity system with a 12-page PDF and Digital Productivity Dashboard.",
+    includes: [
+      "12-page Productivity PDF",
+      "Monthly Overview",
+      "Weekly Planner",
+      "Daily Planner",
+      "Assignment & Deadline Tracker",
+      "Study Session Log",
+      "Habit Tracker",
+      "Exam Preparation Planner",
+      "Digital Productivity Dashboard"
+    ],
+    cover: "images/kit-cover.png",
+    previews: [
+      "images/monthly.png",
+      "images/weekly.png",
+      "images/habit.png",
+      "images/dashboard.png"
+    ]
   }
-  // Add the next product here: put a comma after the } above.
 ];
