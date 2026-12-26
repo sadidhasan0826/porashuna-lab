@@ -45,7 +45,6 @@ const PRODUCTS = [
     name: "2027 Calendar Planner — The Classic Edition",
     category: "PLAN",
     price: 129,
-    preorder: true,
     format: "A4 Landscape Printable PDF",
     summary: "An elegant artistic-minimalist 36-page calendar planner for organising the year.",
     includes: [
@@ -70,7 +69,6 @@ const PRODUCTS = [
     name: "2027 Calendar Planner — The Art Edition",
     category: "PLAN",
     price: 149,
-    preorder: true,
     format: "A4 Landscape Printable PDF",
     summary: "A colourful, expressive 36-page calendar planner featuring Art Nouveau-inspired botanical illustrations.",
     includes: [
@@ -95,7 +93,6 @@ const PRODUCTS = [
     name: "2027 Calendar Planner — Complete Collection",
     category: "PLAN",
     price: 199,
-    preorder: true,
     format: "A4 Landscape Printable PDF",
     summary: "Get both editions of the Porashona Lab 2027 Calendar Planner together.",
     includes: [

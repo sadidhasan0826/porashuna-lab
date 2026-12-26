@@ -7,16 +7,13 @@
   const price = (p) => `${esc(STORE.currency)} ${p.price.toLocaleString("en-US")}`;
   const hasNumber = /^\d{8,15}$/.test(STORE.whatsappNumber);
 
-  const badge = (p) => p.preorder ? `<span class="tag">PRE-ORDER</span>` : "";
   const format = (p) => p.format ? `<p class="muted">${esc(p.format)}</p>` : "";
 
   function orderButton(p) {
-    const verb = p.preorder ? "pre-order" : "order";
-    const label = `${p.preorder ? "Pre-order" : "Order"} on WhatsApp`;
-    if (!hasNumber) return `<a class="btn" aria-disabled="true" title="WhatsApp number not set yet">${label}</a>`;
-    const text = `Hello PORASHONA LAB, I want to ${verb}: ${p.name} (${STORE.currency} ${p.price}).`;
+    if (!hasNumber) return `<a class="btn" aria-disabled="true" title="WhatsApp number not set yet">Order on WhatsApp</a>`;
+    const text = `Hello PORASHONA LAB, I'd like to order: ${p.name} (${STORE.currency} ${p.price}).`;
     const url = `https://wa.me/${STORE.whatsappNumber}?text=${encodeURIComponent(text)}`;
-    return `<a class="btn" href="${url}" target="_blank" rel="noopener">${label}</a>`;
+    return `<a class="btn" href="${url}" target="_blank" rel="noopener">Order on WhatsApp</a>`;
   }
 
   // Shows a button only for an https link or a .pdf file in your repository.
@@ -38,7 +35,6 @@
         ${cover(p)}
         <div class="card-body">
           <small class="muted">${esc(p.category)}</small>
-          ${badge(p)}
           <h3>${esc(p.name)}</h3>
           <p>${esc(p.summary)}</p>
           ${format(p)}
@@ -65,9 +61,8 @@
     dialog.innerHTML = `
       <button class="btn ghost close" type="button">Close</button>
       <h2 id="detail-title">${esc(p.name)}</h2>
-      ${badge(p)}
       <p class="price">${price(p)}</p>
-      ${p.preorder ? `<p>${esc(p.summary)}</p>` : ""}
+      ${p.format ? `<p>${esc(p.summary)}</p>` : ""}
       ${format(p)}
       <h3>What’s included</h3>
       <ul>${p.includes.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>
