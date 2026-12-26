@@ -39,5 +39,77 @@ const PRODUCTS = [
       "images/dashboard.png"
     ],
     sample: "https://drive.google.com/file/d/1qmmBembn4YpfCxs6iIxtZKUxdL-9DQXC/view?usp=drivesdk"
+  },
+  {
+    id: "calendar-2027-classic",
+    name: "2027 Calendar Planner — The Classic Edition",
+    category: "PLAN",
+    price: 129,
+    preorder: true,
+    format: "A4 Landscape Printable PDF",
+    summary: "An elegant artistic-minimalist 36-page calendar planner for organising the year.",
+    includes: [
+      "2027 Year-at-a-Glance",
+      "Bangladesh Holiday Calendar",
+      "12 Monthly Calendar Pages",
+      "12 Monthly Focus Pages",
+      "Annual Goals & Planning",
+      "4 Quarterly Reviews",
+      "Year-End Review"
+    ],
+    cover: "images/classic-2027-cover.png",
+    previews: [
+      "images/classic-2027-preview-1.png",
+      "images/classic-2027-preview-2.png",
+      "images/classic-2027-preview-3.png"
+    ],
+    sample: ""
+  },
+  {
+    id: "calendar-2027-art",
+    name: "2027 Calendar Planner — The Art Edition",
+    category: "PLAN",
+    price: 149,
+    preorder: true,
+    format: "A4 Landscape Printable PDF",
+    summary: "A colourful, expressive 36-page calendar planner featuring Art Nouveau-inspired botanical illustrations.",
+    includes: [
+      "2027 Year-at-a-Glance",
+      "Bangladesh Holiday Calendar",
+      "12 Monthly Calendar Pages",
+      "12 Monthly Focus Pages",
+      "Annual Goals & Planning",
+      "4 Quarterly Reviews",
+      "Year-End Review"
+    ],
+    cover: "images/art-2027-cover.png",
+    previews: [
+      "images/art-2027-preview-1.png",
+      "images/art-2027-preview-2.png",
+      "images/art-2027-preview-3.png"
+    ],
+    sample: ""
+  },
+  {
+    id: "calendar-2027-collection",
+    name: "2027 Calendar Planner — Complete Collection",
+    category: "PLAN",
+    price: 199,
+    preorder: true,
+    format: "A4 Landscape Printable PDF",
+    summary: "Get both editions of the Porashona Lab 2027 Calendar Planner together.",
+    includes: [
+      "The Classic Edition PDF — 36 pages",
+      "The Art Edition PDF — 36 pages",
+      "72 pages total"
+    ],
+    cover: "images/collection-2027-cover.png",
+    previews: [
+      "images/classic-2027-preview-1.png",
+      "images/classic-2027-preview-2.png",
+      "images/art-2027-preview-1.png",
+      "images/art-2027-preview-2.png"
+    ],
+    sample: ""
   }
 ];
