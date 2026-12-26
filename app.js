@@ -17,10 +17,13 @@
   }
 
   // Shows a button only for an https link or a .pdf file in your repository.
+  // A product has one "sample" link, or a "samples" list of labelled links.
   function sampleButton(p) {
-    const link = (p.sample || "").trim();
-    if (!/^(https:\/\/\S+|(?![a-z]+:|\/)\S+\.pdf)$/i.test(link)) return "";
-    return `<a class="btn ghost" href="${esc(link)}" target="_blank" rel="noopener noreferrer">Try Sample</a>`;
+    return (p.samples || [{ label: "Try Sample", url: p.sample }]).map(({ label, url }) => {
+      const link = (url || "").trim();
+      if (!/^(https:\/\/\S+|(?![a-z]+:|\/)\S+\.pdf)$/i.test(link)) return "";
+      return `<a class="btn ghost" href="${esc(link)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
+    }).join("");
   }
 
   const cover = (p) => `<div class="cover">${p.cover

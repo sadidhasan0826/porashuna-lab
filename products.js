@@ -13,6 +13,12 @@ const CATEGORIES = {
   LIFE: "Essentials for everyday student life."
 };
 
+// Calendar sample links. Edit them here.
+const SAMPLES = {
+  classic: "https://drive.google.com/file/d/1o3mdArhvHwPHSM7DXSmUuQs0zJ7W-BDR/view?usp=drivesdk",
+  art: "https://drive.google.com/file/d/14acwnLtWFwDWLkpBX0RqCgooWgtIDtGx/view?usp=drivesdk"
+};
+
 const PRODUCTS = [
   {
     id: "ultimate-student-productivity-kit",
@@ -62,7 +68,7 @@ const PRODUCTS = [
       "images/classic-2027-preview-2.png",
       "images/classic-2027-preview-3.png"
     ],
-    sample: ""
+    sample: SAMPLES.classic
   },
   {
     id: "calendar-2027-art",
@@ -86,7 +92,7 @@ const PRODUCTS = [
       "images/art-2027-preview-2.png",
       "images/art-2027-preview-3.png"
     ],
-    sample: ""
+    sample: SAMPLES.art
   },
   {
     id: "calendar-2027-collection",
@@ -107,6 +113,9 @@ const PRODUCTS = [
       "images/art-2027-preview-1.png",
       "images/art-2027-preview-2.png"
     ],
-    sample: ""
+    samples: [
+      { label: "Classic Edition Sample", url: SAMPLES.classic },
+      { label: "Art Edition Sample", url: SAMPLES.art }
+    ]
   }
 ];
